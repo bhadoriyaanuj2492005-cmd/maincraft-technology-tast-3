@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submissions | Main Crafts Technology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">M</span>
+                <span>MAIN CRAFTS<small>TECHNOLOGY</small>
+                </span>
+            </a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a
+                    href="contact.html">Contact</a><a class="active" href="submissions.html">Submissions</a></div>
+        </nav>
+    </header>
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">FORM RECORDS</p>
+                <h1>Submissions</h1>
+                <p>Your messages saved in this browser.</p>
+            </div>
+        </section>
+        <section class="section container">
+            <div class="submission-heading">
+                <div>
+                    <p class="eyebrow">LOCAL STORAGE</p>
+                    <h2>Submitted Messages</h2>
+                    <p class="muted" id="submissionCount">Loading submissions...</p>
+                </div><button class="btn btn-danger" id="clearSubmissions" type="button">Clear All</button>
+            </div>
+            <div id="submissionsList" class="submission-list" aria-live="polite"></div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© <span data-year></span> Main Crafts Technology. All rights reserved.</p>
+            <div><a href="index.html">Home</a>
+                <a href="about.html">About</a><a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
